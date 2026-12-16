@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none" role="img" aria-label="Logo KB-TKIT Ulul Albab">
+  <!-- Outer soft scalloped badge -->
+  <circle cx="60" cy="60" r="56" fill="#146C43"/>
+  <circle cx="60" cy="60" r="49" fill="#FFFDF7" stroke="#FACC15" stroke-width="3.5" stroke-dasharray="8 4"/>
+  <!-- Rising sun / warm rays behind open book -->
+  <circle cx="60" cy="46" r="18" fill="#FACC15"/>
+  <path d="M60 20V25M41 28L44.5 31.5M79 28L75.5 31.5M34 46H39M81 46H86" stroke="#F97316" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Crescent & star (Islamic identity) -->
+  <path d="M62.5 35.5A9.5 9.5 0 1 0 70.2 50.8A7.6 7.6 0 1 1 62.5 35.5Z" fill="#146C43"/>
+  <path d="M68 37L69.2 39.8L72.2 40.1L69.9 42L70.6 45L68 43.4L65.4 45L66.1 42L63.8 40.1L66.8 39.8L68 37Z" fill="#F97316"/>
+  <!-- Open book (Ilmu / Ulul Albab) -->
+  <path d="M28 60C38 56 50 58 60 66C70 58 82 56 92 60V83C82 79 70 81 60 88C50 81 38 79 28 83V60Z" fill="#1FA866" stroke="#18181B" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M32 63C40 60 50 61.5 58.5 68V83C50 77.5 40 76.5 32 79V63Z" fill="#FFFFFF"/>
+  <path d="M88 63C80 60 70 61.5 61.5 68V83C70 77.5 80 76.5 88 79V63Z" fill="#FFFDF7"/>
+  <!-- Cute sprout / leaf growing from book center -->
+  <path d="M60 66V55" stroke="#146C43" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M60 58C54 57 50 53 51 49C56 49 60 53 60 58Z" fill="#F97316"/>
+  <path d="M60 56C66 55 70 51 69 47C64 47 60 51 60 56Z" fill="#1FA866"/>
+  <!-- Bottom ribbon smile -->
+  <path d="M40 94C47 99 73 99 80 94" stroke="#F97316" stroke-width="4" stroke-linecap="round"/>
+</svg>

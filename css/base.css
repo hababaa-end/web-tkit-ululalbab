@@ -1,0 +1,296 @@
+/* ==========================================================================
+   KB - TKIT Ulul Albab | Base Styles, Reset & Utilities
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--color-ink-body);
+  background-color: var(--color-bg-cream);
+  line-height: 1.65;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+img {
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+h1, h2, h3, h4, h5 {
+  margin: 0;
+  font-family: var(--font-display);
+  color: var(--color-ink);
+  line-height: 1.18;
+  letter-spacing: -0.01em;
+}
+
+p {
+  margin: 0;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-orange);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* === Containers & Sections === */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 4vw, 2rem);
+}
+
+.section {
+  position: relative;
+  padding-block: var(--section-py);
+}
+
+.section--white {
+  background-color: var(--color-bg);
+}
+
+.section--cream {
+  background-color: var(--color-bg-cream);
+}
+
+.section--mint {
+  background-color: var(--color-bg-mint);
+}
+
+.section-header {
+  text-align: center;
+  max-width: 720px;
+  margin-inline: auto;
+  margin-bottom: clamp(2rem, 4vw, 3.25rem);
+}
+
+.section-header--left {
+  text-align: left;
+  margin-inline: 0;
+}
+
+.section-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.4rem 1rem;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-display);
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  background-color: var(--color-green-soft);
+  color: var(--color-green-deep);
+  border: 2px solid var(--color-green-mid);
+  margin-bottom: 0.9rem;
+}
+
+.section-eyebrow--orange {
+  background-color: var(--color-orange-soft);
+  color: var(--color-orange-hover);
+  border-color: var(--color-orange-mid);
+}
+
+.section-eyebrow--yellow {
+  background-color: var(--color-yellow-soft);
+  color: var(--color-ink);
+  border-color: var(--color-yellow);
+}
+
+.section-title {
+  font-size: clamp(1.9rem, 3.8vw, 2.85rem);
+  font-weight: 700;
+  color: var(--color-ink);
+  margin-bottom: 0.85rem;
+}
+
+.section-title .accent-green {
+  color: var(--color-green-deep);
+}
+
+.section-title .accent-orange {
+  color: var(--color-orange);
+}
+
+.section-subtitle {
+  font-size: clamp(0.98rem, 1.5vw, 1.08rem);
+  color: var(--color-ink-muted);
+  line-height: 1.7;
+}
+
+/* === Tactile Playful Buttons === */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 0.85rem 1.65rem;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1rem;
+  line-height: 1.1;
+  transition: transform 0.22s var(--ease-spring), box-shadow 0.22s var(--ease-spring), background-color 0.2s ease;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.btn svg {
+  width: 1.15rem;
+  height: 1.15rem;
+  flex-shrink: 0;
+}
+
+.btn--primary {
+  background-color: var(--color-orange);
+  color: var(--color-white);
+  box-shadow: var(--shadow-tactile-orange);
+}
+
+.btn--primary:hover {
+  background-color: var(--color-orange-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 7px 0 #C2410C;
+}
+
+.btn--primary:active {
+  transform: translateY(3px);
+  box-shadow: 0 2px 0 #C2410C;
+}
+
+.btn--green {
+  background-color: var(--color-green-fresh);
+  color: var(--color-white);
+  box-shadow: var(--shadow-tactile-green);
+}
+
+.btn--green:hover {
+  background-color: var(--color-green-deep);
+  transform: translateY(-2px);
+  box-shadow: 0 7px 0 #0D4B2E;
+}
+
+.btn--green:active {
+  transform: translateY(3px);
+  box-shadow: 0 2px 0 #0D4B2E;
+}
+
+.btn--yellow {
+  background-color: var(--color-yellow);
+  color: var(--color-ink);
+  box-shadow: var(--shadow-tactile-yellow);
+}
+
+.btn--yellow:hover {
+  background-color: #FDE047;
+  transform: translateY(-2px);
+  box-shadow: 0 7px 0 #CA8A04;
+}
+
+.btn--yellow:active {
+  transform: translateY(3px);
+  box-shadow: 0 2px 0 #CA8A04;
+}
+
+.btn--white {
+  background-color: var(--color-white);
+  color: var(--color-green-deep);
+  box-shadow: 0 5px 0 rgba(0, 0, 0, 0.16);
+}
+
+.btn--white:hover {
+  background-color: var(--color-yellow-soft);
+  color: var(--color-ink);
+  transform: translateY(-2px);
+}
+
+.btn--outline {
+  background-color: var(--color-white);
+  color: var(--color-ink);
+  border: 2px solid var(--color-ink);
+  box-shadow: 0 4px 0 var(--color-ink);
+}
+
+.btn--outline:hover {
+  background-color: var(--color-yellow-soft);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 var(--color-ink);
+}
+
+.btn--sm {
+  padding: 0.62rem 1.2rem;
+  font-size: 0.9rem;
+}
+
+.btn--lg {
+  padding: 1rem 2rem;
+  font-size: 1.06rem;
+}
+
+/* === Accessibility Helpers === */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.mt-1 { margin-top: 0.5rem; }
+.mt-2 { margin-top: 1rem; }
+.mt-3 { margin-top: 1.5rem; }
+.mt-4 { margin-top: 2.25rem; }

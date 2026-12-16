@@ -1,0 +1,67 @@
+/* ==========================================================================
+   KB - TKIT Ulul Albab | Design Tokens & Rebranding Center
+   Ubah nilai variabel di file ini untuk menyesuaikan tema warna atau font.
+   ========================================================================== */
+
+:root {
+  /* === Dasar (60%) — Putih & Krem Hangat === */
+  --color-bg: #FFFFFF;
+  --color-bg-cream: #FFFDF7;
+  --color-bg-mint: #F3FAF6;
+  --color-surface: #FFFFFF;
+  --color-border: #E7EFEA;
+
+  /* === Primer 1 (20%) — Hijau Zamrud JSIT === */
+  --color-green-deep: #146C43;
+  --color-green-dark: #0F5434;
+  --color-green-fresh: #1FA866;
+  --color-green-soft: #E6F5ED;
+  --color-green-mid: #CBEAD9;
+
+  /* === Primer 2 (10%) — Oranye Ceria === */
+  --color-orange: #F97316;
+  --color-orange-hover: #EA580C;
+  --color-orange-soft: #FFF1E6;
+  --color-orange-mid: #FED7AA;
+
+  /* === Aksen Ceria (5%) — Kuning Hangat === */
+  --color-yellow: #FACC15;
+  --color-yellow-dark: #EAB308;
+  --color-yellow-soft: #FEF9C3;
+
+  /* === Teks & Kontras (5%) — Hitam Charcoal & Slate === */
+  --color-ink: #18181B;
+  --color-ink-body: #3F3F46;
+  --color-ink-muted: #6B7280;
+  --color-white: #FFFFFF;
+
+  /* === Tipografi === */
+  --font-display: 'Fredoka', 'Comic Neue', system-ui, -apple-system, sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* === Radius & Paper-Craft Feel === */
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 28px;
+  --radius-xl: 40px;
+  --radius-pill: 9999px;
+
+  /* === Elevation & Playful Shadows === */
+  --shadow-xs: 0 2px 8px rgba(20, 108, 67, 0.06);
+  --shadow-sm: 0 6px 20px rgba(24, 24, 27, 0.06);
+  --shadow-md: 0 14px 36px rgba(20, 108, 67, 0.10);
+  --shadow-lg: 0 22px 48px rgba(20, 108, 67, 0.16);
+  --shadow-tactile-orange: 0 5px 0 #C2410C;
+  --shadow-tactile-green: 0 5px 0 #0D4B2E;
+  --shadow-tactile-ink: 0 5px 0 #18181B;
+  --shadow-tactile-yellow: 0 5px 0 #CA8A04;
+
+  /* === Layout & Spacing === */
+  --container-max: 1180px;
+  --nav-height: 76px;
+  --section-py: clamp(3.5rem, 6vw, 5.5rem);
+
+  /* === Motion === */
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+}

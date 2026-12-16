@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PPDB Online 2027/2028 | KB – TKIT Ulul Albab (KB, TK A &amp; TK B Reguler)</title>
+  <meta name="description" content="Informasi jadwal gelombang, syarat pendaftaran, alur PPDB, brosur digital, dan formulir pendaftaran online WhatsApp untuk KB, TK A, dan TK B Reguler KB – TKIT Ulul Albab.">
+  <link rel="icon" type="image/svg+xml" href="assets/svg/logo-tkit-ululalbab.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body class="page-enter">
+  <!-- Top Announcement Bar -->
+  <div class="announcement-bar">
+    <div class="container announcement-bar__inner">
+      <span class="announcement-bar__badge">&#10024; PPDB Dibuka</span>
+      <span data-school="ppdb.announcementText">PPDB Tahun Ajaran 2027/2028 Gelombang 1 Dibuka — Program Reguler KB, TK A &amp; TK B!</span>
+      <a class="announcement-bar__link" href="#form-ppdb">Isi Formulir &darr;</a>
+    </div>
+  </div>
+
+  <!-- Sticky Navbar -->
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="brand" aria-label="Beranda KB - TKIT Ulul Albab">
+        <img class="brand__logo" src="assets/svg/logo-tkit-ululalbab.svg" alt="Logo KB - TKIT Ulul Albab">
+        <span class="brand__text">
+          <span class="brand__name" data-school="identity.shortName">KB – TKIT Ulul Albab</span>
+          <span class="brand__sub">Jaringan JSIT Indonesia • Reguler</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi Utama">
+        <a href="index.html" class="nav-links__item">Beranda</a>
+        <a href="index.html#program" class="nav-links__item">Program</a>
+        <a href="index.html#galeri" class="nav-links__item">Galeri</a>
+        <a href="index.html#kontak" class="nav-links__item">Kontak</a>
+        <a href="tentang.html" class="nav-links__item">Tentang Kami</a>
+        <a href="ppdb.html" class="nav-links__item is-active">PPDB</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <a href="#form-ppdb" class="btn btn--primary btn--sm">Isi Formulir</a>
+        <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="nav-mobile" class="nav-mobile">
+      <div class="nav-mobile__list">
+        <a href="index.html">Beranda</a>
+        <a href="index.html#program">Program Unggulan &amp; Kelas</a>
+        <a href="index.html#galeri">Galeri Kegiatan</a>
+        <a href="index.html#kontak">Lokasi &amp; Kontak</a>
+        <a href="tentang.html">Tentang Kami &amp; Struktur Guru</a>
+        <a href="ppdb.html" class="is-active">Info &amp; Formulir PPDB</a>
+      </div>
+      <a href="#form-ppdb" class="btn btn--primary" style="width:100%;">Isi Formulir Pendaftaran</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Page Header PPDB -->
+    <section class="page-hero">
+      <svg class="hero__doodle hero__doodle--1 doodle-float" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <path d="M32 6L37.5 22.5L55 24L41.5 35.5L45.5 53L32 43.5L18.5 53L22.5 35.5L9 24L26.5 22.5L32 6Z" fill="#FACC15"/>
+      </svg>
+      <svg class="hero__doodle hero__doodle--2 doodle-wiggle" viewBox="0 0 80 48" fill="none" aria-hidden="true">
+        <path d="M6 34L20 14L34 34L48 14L62 34" stroke="#F97316" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Beranda</a>
+          <span>/</span>
+          <span>PPDB Online</span>
+        </nav>
+        <div class="jsit-pill" style="display:inline-flex;margin-bottom:1rem;">
+          <img src="assets/images/logo-jsit.png" alt="Logo JSIT Indonesia">
+          <span>Status: Gelombang 1 Dibuka • TA 2027/2028</span>
+        </div>
+        <h1 class="page-hero__title">Penerimaan Peserta Didik Baru (PPDB)</h1>
+        <p class="page-hero__desc">
+          Pendaftaran jenjang <strong>KB (Kelompok Bermain), TK A, dan TK B</strong> — <strong>Program Reguler (Non-Fullday)</strong>. Praktis, transparan, dan langsung terhubung ke WhatsApp Admin.
+        </p>
+        <div class="hero__cta" style="margin-top:1.5rem;margin-bottom:0;">
+          <a href="#form-ppdb" class="btn btn--primary btn--lg">Daftar Sekarang &darr;</a>
+          <a href="brosur.html" target="_blank" class="btn btn--yellow btn--lg">Unduh / Cetak Brosur</a>
+        </div>
+      </div>
+
+      <div class="wave-divider" aria-hidden="true">
+        <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+          <path d="M0,44 C60,8 120,8 180,44 C240,80 300,80 360,44 C420,8 480,8 540,44 C600,80 660,80 720,44 C780,8 840,8 900,44 C960,80 1020,80 1080,44 C1140,8 1200,8 1260,44 C1320,80 1380,80 1440,44 L1440,80 L0,80 Z" fill="#FFFDF7"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 2. Jadwal & Gelombang Pendaftaran -->
+    <section class="section section--cream">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">&#128197; Jadwal Pendaftaran</span>
+          <h2 class="section-title">Gelombang PPDB <span class="accent-green">Tahun Ajaran 2027/2028</span></h2>
+          <p class="section-subtitle">
+            Segera amankan kuota kelas pilihan ananda di Gelombang 1 sebelum kapasitas rombongan belajar terpenuhi.
+          </p>
+        </div>
+
+        <div id="ppdb-waves-grid" class="wave-cards-grid"></div>
+      </div>
+    </section>
+
+    <!-- 3. Program Kelas (KB, TK A, TK B — Reguler Non-Fullday) -->
+    <section class="section section--white" id="jenjang">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow section-eyebrow--orange">&#127890; Jenjang &amp; Jam Belajar</span>
+          <h2 class="section-title">Pilihan Kelas <span class="accent-orange">Program Reguler</span></h2>
+          <p class="section-subtitle">
+            Seluruh program di KB – TKIT Ulul Albab diselenggarakan secara reguler (non-fullday), Senin hingga Jumat.
+          </p>
+        </div>
+
+        <div class="class-grid" data-render="classes"></div>
+      </div>
+    </section>
+
+    <!-- 4. Alur Pendaftaran (4 Langkah) -->
+    <section class="section section--mint">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow section-eyebrow--yellow">&#128640; Mudah &amp; Cepat</span>
+          <h2 class="section-title">Alur Pendaftaran <span class="accent-green">4 Langkah Praktis</span></h2>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card reveal delay-1">
+            <div class="step-card__num">1</div>
+            <h3 class="step-card__title">Isi Formulir Online</h3>
+            <p class="step-card__desc">Lengkapi biodata singkat calon siswa &amp; orang tua di formulir pendaftaran bawah halaman ini.</p>
+          </article>
+          <article class="step-card reveal delay-2">
+            <div class="step-card__num">2</div>
+            <h3 class="step-card__title">Kirim ke WhatsApp</h3>
+            <p class="step-card__desc">Klik kirim — data otomatis tersusun rapi dan langsung masuk ke chat Admin PPDB untuk konfirmasi.</p>
+          </article>
+          <article class="step-card reveal delay-3">
+            <div class="step-card__num">3</div>
+            <h3 class="step-card__title">Kunjungan &amp; Berkas</h3>
+            <p class="step-card__desc">Ayah &amp; Bunda mengajak ananda bermain mengenal lingkungan sekolah sambil menyerahkan berkas fotokopi.</p>
+          </article>
+          <article class="step-card reveal delay-4">
+            <div class="step-card__num">4</div>
+            <h3 class="step-card__title">Daftar Ulang</h3>
+            <p class="step-card__desc">Menyelesaikan administrasi daftar ulang, pengukuran seragam, dan ananda resmi bergabung di KB – TKIT Ulul Albab.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Persyaratan Berkas & Unduh Brosur -->
+    <section class="section section--white">
+      <div class="container">
+        <div class="req-brosur-grid reveal">
+          <div class="paper-craft-box paper-craft-box--solid" style="padding:clamp(1.6rem,3.5vw,2.4rem);">
+            <span class="section-eyebrow" style="margin-bottom:0.8rem;">&#128203; Persyaratan Pendaftaran</span>
+            <h2 class="section-title" style="font-size:clamp(1.55rem,2.8vw,2rem);margin-bottom:1.1rem;">Dokumen yang Perlu Disiapkan</h2>
+            <ul id="ppdb-requirements-list" style="display:flex;flex-direction:column;gap:0.85rem;font-size:0.95rem;"></ul>
+          </div>
+
+          <div class="brosur-card">
+            <div>
+              <span class="status-pill" style="background:rgba(255,255,255,0.2);color:#fff;">&#128196; Brosur Digital A4</span>
+              <h3 style="margin-bottom:0.65rem;">Butuh Ringkasan Info untuk Disimpan atau Dibagikan ke Keluarga?</h3>
+              <p>
+                Buka brosur digital KB – TKIT Ulul Albab yang memuat profil JSIT, pilihan kelas KB/TK A/TK B reguler, jadwal gelombang, persyaratan, dan kontak resmi — siap cetak atau simpan ke PDF langsung dari HP maupun laptop.
+              </p>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:0.75rem;">
+              <a href="brosur.html" target="_blank" class="btn btn--yellow btn--lg" style="width:100%;">Buka &amp; Unduh Brosur PDF &rarr;</a>
+              <a href="#" data-wa-link data-wa-msg="Assalamu'alaikum Wr. Wb. Admin KB - TKIT Ulul Albab, mohon kirimkan informasi rincian biaya PPDB TA 2027/2028 untuk kelas KB/TK A/TK B. Terima kasih." class="btn btn--white" style="width:100%;">Tanya Rincian Biaya via WA</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Formulir Pendaftaran Online -> WhatsApp Otomatis -->
+    <section class="section section--cream" id="form-ppdb">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow section-eyebrow--orange">&#128221; Formulir Pendaftaran Online</span>
+          <h2 class="section-title">Daftar Sekarang via <span class="accent-green">WhatsApp Admin</span></h2>
+          <p class="section-subtitle">
+            Isi data di bawah dengan benar. Setelah tombol kirim diklik, pesan pendaftaran terformat otomatis akan langsung terbuka di aplikasi WhatsApp Anda.
+          </p>
+        </div>
+
+        <div class="paper-craft-box reveal" style="max-width:880px;margin-inline:auto;">
+          <form id="ppdb-form" novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label class="form-label" for="nama_lengkap">Nama Lengkap Calon Siswa <span class="req">*</span></label>
+                <input class="form-control" type="text" id="nama_lengkap" name="nama_lengkap" placeholder="Contoh: Muhammad Azzam Al-Fatih" required>
+                <span class="form-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="nama_panggilan">Nama Panggilan <span class="req">*</span></label>
+                <input class="form-control" type="text" id="nama_panggilan" name="nama_panggilan" placeholder="Contoh: Azzam" required>
+                <span class="form-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="program_kelas">Pilihan Program Kelas (Reguler) <span class="req">*</span></label>
+                <select class="form-control" id="program_kelas" name="program_kelas" required>
+                  <option value="">-- Pilih Jenjang Kelas --</option>
+                  <option value="KB (Kelompok Bermain — Usia 3–4 Tahun, Reguler)">KB (Kelompok Bermain — Usia 3–4 Tahun)</option>
+                  <option value="TK A (Usia 4–5 Tahun, Reguler)">TK A (Usia 4–5 Tahun)</option>
+                  <option value="TK B (Usia 5–6 Tahun, Reguler)">TK B (Usia 5–6 Tahun)</option>
+                </select>
+                <span class="form-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="jenis_kelamin">Jenis Kelamin <span class="req">*</span></label>
+                <select class="form-control" id="jenis_kelamin" name="jenis_kelamin" required>
+                  <option value="">-- Pilih Jenis Kelamin --</option>
+                  <option value="Laki-laki">Laki-laki</option>
+                  <option value="Perempuan">Perempuan</option>
+                </select>
+                <span class="form-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="tempat_lahir">Tempat Lahir <span class="req">*</span></label>
+                <input class="form-control" type="text" id="tempat_lahir" name="tempat_lahir" placeholder="Contoh: Nganjuk" required>
+                <span class="form-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="tanggal_lahir">Tanggal Lahir <span class="req">*</span></label>
+                <input class="form-control" type="date" id="tanggal_lahir" name="tanggal_lahir" required>
+                <span class="form-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="nama_ortu">Nama Orang Tua / Wali <span class="req">*</span></label>
+                <input class="form-control" type="text" id="nama_ortu" name="nama_ortu" placeholder="Contoh: Bunda Siti Rahmah" required>
+                <span class="form-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="wa_ortu">Nomor WhatsApp Orang Tua <span class="req">*</span></label>
+                <input class="form-control" type="tel" id="wa_ortu" name="wa_ortu" placeholder="Contoh: 081234567890" required>
+                <span class="form-error"></span>
+              </div>
+
+              <div class="form-group form-group--full">
+                <label class="form-label" for="alamat">Alamat Singkat <span class="req">*</span></label>
+                <input class="form-control" type="text" id="alamat" name="alamat" placeholder="Contoh: Ds. Lambangkuning, Kec. Kertosono, Kab. Nganjuk" required>
+                <span class="form-error"></span>
+              </div>
+
+              <div class="form-group form-group--full">
+                <label class="form-label" for="catatan">Catatan atau Pertanyaan Tambahan (Opsional)</label>
+                <textarea class="form-control" id="catatan" name="catatan" rows="3" placeholder="Misal: Ingin menanyakan jadwal survei sekolah atau rincian biaya seragam..."></textarea>
+              </div>
+            </div>
+
+            <div class="form-actions mt-3">
+              <button type="submit" class="btn btn--green btn--lg">
+                <span>Kirim Pendaftaran via WhatsApp</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </button>
+              <button type="button" id="btn-copy-format" class="btn btn--outline">
+                <span>Salin Format Pendaftaran</span>
+              </button>
+            </div>
+            <p style="font-size:0.84rem;color:var(--color-ink-muted);margin-top:0.85rem;">
+              &#128274; Data yang Anda isi tidak disimpan di server pihak ketiga dan langsung dikirim ke WhatsApp resmi Admin PPDB KB – TKIT Ulul Albab (<strong data-school="identity.whatsappDisplay">+62 856-9311-1207</strong>).
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FAQ PPDB -->
+    <section class="section section--white" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow section-eyebrow--yellow">&#10067; Pertanyaan Umum</span>
+          <h2 class="section-title">FAQ Seputar <span class="accent-green">PPDB KB – TKIT Ulul Albab</span></h2>
+          <p class="section-subtitle">
+            Temukan jawaban cepat atas pertanyaan yang paling sering ditanyakan oleh Ayah &amp; Bunda.
+          </p>
+        </div>
+
+        <div id="faq-accordion" class="faq-list reveal"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div style="display:flex;align-items:center;gap:0.75rem;">
+            <img src="assets/svg/logo-tkit-ululalbab.svg" alt="Logo KB - TKIT Ulul Albab" width="46" height="46">
+            <div>
+              <div class="footer__brand-name" data-school="identity.shortName">KB – TKIT Ulul Albab</div>
+              <div style="font-size:0.8rem;color:var(--color-yellow);" data-school="identity.yayasan">Yayasan Ulul Albab Nganjuk</div>
+            </div>
+          </div>
+          <p class="footer__desc" data-school="identity.tagline">
+            Tumbuh Ceria, Berakhlak Qur'ani, Siap Jadi Generasi Ulul Albab.
+          </p>
+          <div class="footer__jsit">
+            <img src="assets/images/logo-jsit.png" alt="Logo JSIT Indonesia">
+            <span>Anggota Jaringan JSIT Indonesia</span>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Navigasi</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="tentang.html">Tentang Kami</a></li>
+            <li><a href="tentang.html#struktur">Struktur Organisasi &amp; Guru</a></li>
+            <li><a href="ppdb.html">Info &amp; Daftar PPDB</a></li>
+            <li><a href="brosur.html" target="_blank">Brosur Digital PPDB</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Program Reguler</h4>
+          <ul class="footer__links">
+            <li><a href="#jenjang">Kelompok Bermain (KB)</a></li>
+            <li><a href="#jenjang">TK Kelompok A</a></li>
+            <li><a href="#jenjang">TK Kelompok B</a></li>
+            <li><a href="tentang.html#rutinitas">Rutinitas Harian Anak</a></li>
+            <li><a href="#faq">FAQ Pendaftaran</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Alamat &amp; Kontak</h4>
+          <ul class="footer__links">
+            <li data-school="identity.address">Gg. Pudak No. 20 RT.02/RW.18, Lambangkuning, Kec. Kertosono, Kab. Nganjuk</li>
+            <li>WA: <a href="#" data-wa-link style="color:var(--color-yellow);font-weight:700;" data-school="identity.whatsappDisplay">+62 856-9311-1207</a></li>
+            <li data-school="identity.email">tkitululalbab.lb@gmail.com</li>
+            <li style="font-size:0.82rem;opacity:0.75;">NPSN TK: 69765399 • NPSN KB: 69765583</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>&copy; 2026 KB – TKIT Ulul Albab • Yayasan Ulul Albab Nganjuk.</span>
+        <span>Standar Mutu Jaringan Sekolah Islam Terpadu (JSIT) Indonesia</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="#" data-wa-link class="wa-float" aria-label="Chat Admin PPDB via WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.89-9.89 9.89zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+    </svg>
+    <span>Tanya Admin WA</span>
+  </a>
+
+  <script src="js/school-data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/ppdb.js"></script>
+</body>
+</html>
