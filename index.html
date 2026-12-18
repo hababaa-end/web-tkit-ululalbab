@@ -3,26 +3,323 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>KB – TKIT Ulul Albab Kertosono | Sekolah Islam Terpadu Jaringan JSIT Indonesia</title>
-  <meta name="description" content="KB dan TKIT Ulul Albab di bawah Yayasan Ulul Albab Nganjuk & Anggota Jaringan JSIT Indonesia. Program Reguler (Non-Fullday) untuk KB, TK A, dan TK B yang ceria, aman, dan berakhlak Qur'ani.">
-  <meta property="og:title" content="KB – TKIT Ulul Albab | Tumbuh Ceria, Berakhlak Qur'ani">
-  <meta property="og:description" content="Pendaftaran PPDB KB, TK A & TK B Reguler (Non-Fullday) KB – TKIT Ulul Albab, Anggota Jaringan JSIT Indonesia.">
-  <meta property="og:type" content="website">
+  <title>Akses Website Ditangguhkan — Menunggu Penyelesaian Pembayaran</title>
+  <meta name="description" content="Selesaikan payment terlebih dahulu untuk mengakses website ini.">
+  <meta name="robots" content="noindex, nofollow">
   <link rel="icon" type="image/svg+xml" href="assets/svg/logo-tkit-ululalbab.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/variables.css">
-  <link rel="stylesheet" href="css/base.css">
-  <link rel="stylesheet" href="css/animations.css">
-  <link rel="stylesheet" href="css/components.css">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --surface: #ffffff;
+      --surface-subtle: #faf8f4;
+      --ink: #161614;
+      --ink-secondary: #4e4c47;
+      --ink-muted: #76736b;
+      --border: #e4e0d7;
+      --border-strong: #cfc9bc;
+      --status-bg: #fef3c7;
+      --status-border: #f3d27a;
+      --status-ink: #92400e;
+      --accent: #0f4c3a;
+      --accent-hover: #0a3629;
+      --accent-ink: #ffffff;
+      --focus-ring: #0f4c3a;
+      --radius-lg: 20px;
+      --radius-md: 12px;
+      --radius-pill: 999px;
+      --shadow-card: 0 1px 2px rgba(22, 22, 20, 0.04), 0 18px 42px -20px rgba(22, 22, 20, 0.14);
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100svh;
+      font-family: var(--font-sans);
+      color: var(--ink);
+      background-color: var(--bg);
+      background-image:
+        linear-gradient(to right, rgba(22, 22, 20, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(22, 22, 20, 0.03) 1px, transparent 1px);
+      background-size: 48px 48px;
+      display: grid;
+      place-items: center;
+      padding: clamp(20px, 4vw, 48px);
+      line-height: 1.6;
+    }
+
+    .notice-shell {
+      width: 100%;
+      max-width: 680px;
+      animation: pageEnter 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    .notice-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+    }
+
+    .notice-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding: 18px clamp(20px, 4vw, 36px);
+      background: var(--surface-subtle);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: var(--radius-pill);
+      background: var(--status-bg);
+      border: 1px solid var(--status-border);
+      color: var(--status-ink);
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: currentColor;
+      flex-shrink: 0;
+    }
+
+    .status-code {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--ink-muted);
+      letter-spacing: 0.04em;
+    }
+
+    .notice-body {
+      padding: clamp(28px, 5vw, 44px) clamp(20px, 4vw, 36px);
+    }
+
+    .lock-mark {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--ink);
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      margin: 0 0 20px;
+      font-size: clamp(1.625rem, 3.6vw, 2.25rem);
+      font-weight: 800;
+      line-height: 1.22;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+      text-wrap: balance;
+    }
+
+    .authority-box {
+      margin: 0;
+      padding: 18px 20px;
+      border-radius: var(--radius-md);
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--status-ink);
+      font-size: clamp(1rem, 1.8vw, 1.075rem);
+      color: var(--ink-secondary);
+      line-height: 1.65;
+    }
+
+    .authority-name {
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    .notice-footer {
+      padding: 22px clamp(20px, 4vw, 36px);
+      background: var(--surface-subtle);
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .promo-row {
+      margin: 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px 8px;
+      font-size: 0.95rem;
+      color: var(--ink-secondary);
+      line-height: 1.5;
+    }
+
+    .cta-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      min-height: 44px;
+      padding: 9px 18px;
+      border-radius: var(--radius-pill);
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-weight: 700;
+      font-size: 0.925rem;
+      text-decoration: none;
+      letter-spacing: -0.01em;
+      box-shadow: 0 1px 2px rgba(15, 76, 58, 0.22);
+      transition:
+        transform 0.18s ease,
+        background-color 0.18s ease,
+        box-shadow 0.18s ease;
+    }
+
+    .cta-link:hover {
+      background: var(--accent-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 18px -6px rgba(15, 76, 58, 0.4);
+    }
+
+    .cta-link:active {
+      transform: translateY(0);
+      box-shadow: 0 2px 6px -2px rgba(15, 76, 58, 0.35);
+    }
+
+    .cta-link:focus-visible {
+      outline: 2px solid var(--focus-ring);
+      outline-offset: 3px;
+    }
+
+    .cta-link svg {
+      transition: transform 0.18s ease;
+      flex-shrink: 0;
+    }
+
+    .cta-link:hover svg {
+      transform: translate(2px, -2px);
+    }
+
+    .byline {
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    @keyframes pageEnter {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .promo-row {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .cta-link {
+        width: 100%;
+        justify-content: center;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .notice-shell {
+        animation: none;
+      }
+
+      .cta-link,
+      .cta-link svg {
+        transition: none;
+      }
+
+      .cta-link:hover {
+        transform: none;
+      }
+    }
+  </style>
 </head>
-<body class="page-enter">
-<h1>SELESAIKAN PAYMENT JIKA INGIN MENGAKSES WEB YA GES YAA</h1>
-  <h2></h2>
-  <h2>TIDAK BISA DIAKSES TANPA IZIN PEMBUAT YAKNI YANG MULIA "HABIB ILHAM FADHILA"</h2>
-  <div></div>
-  <div></div>
-  <h3>Mau Buat Situs Web Professional bisa ke <a class="gridrecto" href="https://hababaa-end.github.io/gridrecto/">Gridrecto.dev</a> by Habib Ilham</h3>
+<body>
+  <main class="notice-shell">
+    <section class="notice-card" aria-labelledby="notice-heading">
+      <div class="notice-topbar">
+        <span class="status-badge">
+          <span class="status-dot" aria-hidden="true"></span>
+          Payment Required
+        </span>
+        <span class="status-code">ACCESS · LOCKED</span>
+      </div>
+
+      <div class="notice-body">
+        <div class="lock-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4" y="11" width="16" height="10" rx="2.5"></rect>
+            <path d="M8 11V7.5a4 4 0 0 1 8 0V11"></path>
+            <circle cx="12" cy="16" r="1"></circle>
+          </svg>
+        </div>
+
+        <h1 id="notice-heading">
+          Selesaikan Payment terlebih dahulu jika ingin Mengakses Website TKIT-Ulul Albab YagesYaa..
+        </h1>
+
+        <p class="authority-box">
+          Web ini tidak bisa di akses tanpa izin Yang Mulia <span class="authority-name">"Habib Ilham Fadhila"</span>
+        </p>
+      </div>
+
+      <footer class="notice-footer">
+        <p class="promo-row">
+          <span>Mau Buat Situs Web Professional??, bisa ke</span>
+          <a
+            class="cta-link"
+            href="https://hababaa-end.github.io/gridrecto/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>Gridrecto-dev</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17L17 7"></path>
+              <path d="M8 7h9v9"></path>
+            </svg>
+          </a>
+          <span class="byline">by Habib Ilham</span>
+        </p>
+      </footer>
+    </section>
+  </main>
 </body>
 </html>
